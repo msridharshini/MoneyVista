@@ -53,7 +53,7 @@ src/
         └── Skeletons.jsx
 ```
 
-## 🛠 Installation
+##  Installation
 
 
 
@@ -66,7 +66,7 @@ npm run dev
 # 3. Open http://localhost:5173
 ```
 
-## 🏗 Build for Production
+##  Build for Production
 
 ```bash
 npm run build
