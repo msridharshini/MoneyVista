@@ -1,0 +1,62 @@
+export const CATEGORIES = [
+  'Food & Dining','Transportation','Shopping','Entertainment',
+  'Healthcare','Utilities','Salary','Freelance','Investment','Rent',
+];
+
+export const CATEGORY_COLORS = {
+  'Food & Dining':'#6366f1','Transportation':'#f59e0b','Shopping':'#ec4899',
+  'Entertainment':'#8b5cf6','Healthcare':'#06b6d4','Utilities':'#64748b',
+  'Salary':'#22c55e','Freelance':'#10b981','Investment':'#3b82f6','Rent':'#ef4444',
+};
+
+export const initialTransactions = [
+  {id:'1', date:'2024-01-05',description:'Monthly Salary',category:'Salary',type:'income',amount:5200},
+  {id:'2', date:'2024-01-07',description:'Grocery Store',category:'Food & Dining',type:'expense',amount:134},
+  {id:'3', date:'2024-01-09',description:'Netflix Subscription',category:'Entertainment',type:'expense',amount:15},
+  {id:'4', date:'2024-01-10',description:'Uber Ride',category:'Transportation',type:'expense',amount:22},
+  {id:'5', date:'2024-01-12',description:'Freelance Project',category:'Freelance',type:'income',amount:850},
+  {id:'6', date:'2024-01-14',description:'Electricity Bill',category:'Utilities',type:'expense',amount:78},
+  {id:'7', date:'2024-01-15',description:'Amazon Shopping',category:'Shopping',type:'expense',amount:210},
+  {id:'8', date:'2024-01-18',description:'Doctor Visit',category:'Healthcare',type:'expense',amount:90},
+  {id:'9', date:'2024-01-20',description:'Monthly Rent',category:'Rent',type:'expense',amount:1400},
+  {id:'10',date:'2024-01-22',description:'Stock Dividend',category:'Investment',type:'income',amount:320},
+  {id:'11',date:'2024-02-05',description:'Monthly Salary',category:'Salary',type:'income',amount:5200},
+  {id:'12',date:'2024-02-08',description:'Restaurant Dinner',category:'Food & Dining',type:'expense',amount:67},
+  {id:'13',date:'2024-02-10',description:'Bus Pass',category:'Transportation',type:'expense',amount:45},
+  {id:'14',date:'2024-02-12',description:'Spotify Premium',category:'Entertainment',type:'expense',amount:10},
+  {id:'15',date:'2024-02-15',description:'Freelance Design',category:'Freelance',type:'income',amount:1100},
+  {id:'16',date:'2024-02-17',description:'Water Bill',category:'Utilities',type:'expense',amount:35},
+  {id:'17',date:'2024-02-19',description:'Clothing Store',category:'Shopping',type:'expense',amount:175},
+  {id:'18',date:'2024-02-20',description:'Monthly Rent',category:'Rent',type:'expense',amount:1400},
+  {id:'19',date:'2024-02-24',description:'Pharmacy',category:'Healthcare',type:'expense',amount:42},
+  {id:'20',date:'2024-02-26',description:'Investment Return',category:'Investment',type:'income',amount:410},
+  {id:'21',date:'2024-03-05',description:'Monthly Salary',category:'Salary',type:'income',amount:5200},
+  {id:'22',date:'2024-03-07',description:'Grocery Store',category:'Food & Dining',type:'expense',amount:155},
+  {id:'23',date:'2024-03-09',description:'Petrol Refill',category:'Transportation',type:'expense',amount:60},
+  {id:'24',date:'2024-03-11',description:'Movie Tickets',category:'Entertainment',type:'expense',amount:28},
+  {id:'25',date:'2024-03-14',description:'Freelance Writing',category:'Freelance',type:'income',amount:600},
+  {id:'26',date:'2024-03-16',description:'Internet Bill',category:'Utilities',type:'expense',amount:55},
+  {id:'27',date:'2024-03-18',description:'Electronics Store',category:'Shopping',type:'expense',amount:340},
+  {id:'28',date:'2024-03-20',description:'Monthly Rent',category:'Rent',type:'expense',amount:1400},
+  {id:'29',date:'2024-03-22',description:'Health Insurance',category:'Healthcare',type:'expense',amount:120},
+  {id:'30',date:'2024-03-28',description:'Dividend Income',category:'Investment',type:'income',amount:290},
+  {id:'31',date:'2024-04-05',description:'Monthly Salary',category:'Salary',type:'income',amount:5200},
+  {id:'32',date:'2024-04-07',description:'Cafe & Coffee',category:'Food & Dining',type:'expense',amount:88},
+  {id:'33',date:'2024-04-10',description:'Train Tickets',category:'Transportation',type:'expense',amount:75},
+  {id:'34',date:'2024-04-13',description:'Concert Tickets',category:'Entertainment',type:'expense',amount:95},
+  {id:'35',date:'2024-04-16',description:'Freelance Dev Work',category:'Freelance',type:'income',amount:1400},
+  {id:'36',date:'2024-04-18',description:'Gas Bill',category:'Utilities',type:'expense',amount:48},
+  {id:'37',date:'2024-04-20',description:'Monthly Rent',category:'Rent',type:'expense',amount:1400},
+  {id:'38',date:'2024-04-23',description:'Sports Gear',category:'Shopping',type:'expense',amount:130},
+  {id:'39',date:'2024-04-26',description:'Eye Check-up',category:'Healthcare',type:'expense',amount:65},
+  {id:'40',date:'2024-04-29',description:'Stock Dividend',category:'Investment',type:'income',amount:375},
+];
+
+export const monthlyChartData = [
+  {month:'Jan',income:6370,expenses:1949,balance:4421},
+  {month:'Feb',income:6710,expenses:1774,balance:4936},
+  {month:'Mar',income:6090,expenses:2158,balance:3932},
+  {month:'Apr',income:6975,expenses:1901,balance:5074},
+  {month:'May',income:5800,expenses:2100,balance:3700},
+  {month:'Jun',income:7200,expenses:1850,balance:5350},
+];
